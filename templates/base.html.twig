@@ -10,10 +10,15 @@
     </head>
     <body>
         <nav>
-            <a href="{{ path('app_home') }}">Accueil</a>
-            <a href="{{ path('app_livre_index') }}">Livres</a>
-            <a href="{{ path('app_auteur_index') }}">Auteurs</a>
-            <a href="{{ path('app_genre_index') }}">Genres</a>
+            <div class="nav-contenu">
+                <span class="titre-site">📚 Bibliothèque</span>
+                <div class="nav-liens">
+                    <a href="{{ path('app_home') }}">Accueil</a>
+                    <a href="{{ path('app_livre_index') }}">Livres</a>
+                    <a href="{{ path('app_auteur_index') }}">Auteurs</a>
+                    <a href="{{ path('app_genre_index') }}">Genres</a>
+                </div>
+            </div>
         </nav>
 
         <main>

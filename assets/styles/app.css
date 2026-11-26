@@ -1,42 +1,89 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #eef2f6;
-    color: #2c3e50;
+    background-color: #f4f1ee;
+    color: #262626;
     margin: 0;
     padding: 0;
 }
 
 nav {
-    background-color: #1e293b;
-    padding: 15px 30px;
+    background-color: #1c1917;
+    border-bottom: 3px solid #881337;
+    padding: 16px 0;
 }
 
-nav a {
+.nav-contenu {
+    width: 85%;
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titre-site {
     color: #ffffff;
-    text-decoration: none;
-    margin-right: 25px;
+    font-size: 20px;
     font-weight: bold;
 }
 
-nav a:hover {
-    color: #38bdf8;
+.nav-liens a {
+    color: #e7e5e4;
+    text-decoration: none;
+    margin-left: 24px;
+    font-weight: bold;
+}
+
+.nav-liens a:hover {
+    color: #fda4af;
 }
 
 main {
     background-color: #ffffff;
-    width: 80%;
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 25px 30px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    width: 85%;
+    max-width: 920px;
+    margin: 35px auto;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
 }
 
 h1 {
     margin-top: 0;
-    color: #1e293b;
-    border-bottom: 2px solid #e2e8f0;
-    padding-bottom: 10px;
+    color: #1c1917;
+    border-bottom: 2px solid #f4f1ee;
+    padding-bottom: 12px;
+}
+
+.sous-titre {
+    color: #57534e;
+    margin-bottom: 25px;
+}
+
+.grille-accueil {
+    display: flex;
+    gap: 20px;
+}
+
+.carte {
+    flex: 1;
+    background-color: #faf8f6;
+    border: 1px solid #e7e5e4;
+    border-top: 3px solid #881337;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.carte h3 {
+    margin-top: 0;
+    color: #881337;
+}
+
+.carte p {
+    color: #57534e;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 18px;
 }
 
 table {
@@ -46,70 +93,82 @@ table {
 }
 
 th {
-    background-color: #f8fafc;
-    color: #334155;
-    border-bottom: 2px solid #cbd5e1;
+    background-color: #faf8f6;
+    color: #1c1917;
+    border-bottom: 2px solid #d6d3d1;
+    font-size: 14px;
 }
 
 th, td {
-    padding: 12px;
+    padding: 13px 12px;
     text-align: left;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e7e5e4;
 }
 
 tr:hover {
-    background-color: #f8fafc;
+    background-color: #faf8f6;
 }
 
-main a {
-    color: #2563eb;
+td a {
+    display: inline-block;
+    background-color: #f4f1ee;
+    color: #881337;
+    padding: 5px 10px;
+    border-radius: 4px;
     text-decoration: none;
-    margin-right: 12px;
+    font-size: 13px;
     font-weight: bold;
+    margin-right: 6px;
 }
 
-main a:hover {
-    text-decoration: underline;
+td a:hover {
+    background-color: #881337;
+    color: #ffffff;
+}
+
+main > a {
+    display: inline-block;
+    background-color: #1c1917;
+    color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+main > a:hover {
+    background-color: #881337;
 }
 
 input[type="text"], input[type="date"], select {
-    padding: 8px;
-    border: 1px solid #cbd5e1;
-    border-radius: 4px;
-    margin: 5px 0 15px 0;
+    padding: 10px;
+    border: 1px solid #d6d3d1;
+    border-radius: 5px;
+    margin: 6px 0 16px 0;
     width: 100%;
-    max-width: 350px;
+    max-width: 380px;
     display: block;
+    background-color: #fafaf9;
 }
 
-button {
-    background-color: #2563eb;
-    color: white;
+button, .btn-lien {
+    display: inline-block;
+    background-color: #881337;
+    color: #ffffff;
     padding: 10px 18px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     font-weight: bold;
-    margin-top: 10px;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 8px;
 }
 
-button:hover {
-    background-color: #1d4ed8;
-}
-.liens-accueil {
-    margin-top: 20px;
+button:hover, .btn-lien:hover {
+    background-color: #6b0f2b;
 }
 
-.btn-lien {
-    display: inline-block;
-    background-color: #2563eb;
-    color: #ffffff !important;
-    padding: 10px 16px;
-    border-radius: 5px;
-    text-decoration: none !important;
-    margin-right: 10px;
-}
-
-.btn-lien:hover {
-    background-color: #1d4ed8;
-}

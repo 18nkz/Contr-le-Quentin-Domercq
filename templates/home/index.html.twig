@@ -3,12 +3,26 @@
 {% block title %}Accueil - Bibliothèque{% endblock %}
 
 {% block body %}
-    <h1>Gestion de la Bibliothèque</h1>
-    <p>Utilisez le menu ou les raccourcis ci-dessous pour consulter et ajouter des éléments :</p>
+    <h1>Bienvenue dans votre Bibliothèque</h1>
+    <p class="sous-titre">Consultez, ajoutez ou modifiez vos livres, auteurs et genres littéraires en quelques clics.</p>
 
-    <div class="liens-accueil">
-        <a class="btn-lien" href="{{ path('app_livre_index') }}">Gérer les Livres</a>
-        <a class="btn-lien" href="{{ path('app_auteur_index') }}">Gérer les Auteurs</a>
-        <a class="btn-lien" href="{{ path('app_genre_index') }}">Gérer les Genres</a>
+    <div class="grille-accueil">
+        <div class="carte">
+            <h3>Livres</h3>
+            <p>Gérer le catalogue des ouvrages et leurs dates de parution.</p>
+            <a class="btn-lien" href="{{ path('app_livre_index') }}">Voir les livres</a>
+        </div>
+
+        <div class="carte">
+            <h3>Auteurs</h3>
+            <p>Consulter et enregistrer les écrivains de la bibliothèque.</p>
+            <a class="btn-lien" href="{{ path('app_auteur_index') }}">Voir les auteurs</a>
+        </div>
+
+        <div class="carte">
+            <h3>Genres</h3>
+            <p>Organiser les catégories et styles littéraires disponibles.</p>
+            <a class="btn-lien" href="{{ path('app_genre_index') }}">Voir les genres</a>
+        </div>
     </div>
 {% endblock %}
