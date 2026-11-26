@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - Bibliothèque{% endblock %}
+
+{% block body %}
+    <h1>Gestion de la Bibliothèque</h1>
+    <p>Utilisez le menu ou les raccourcis ci-dessous pour consulter et ajouter des éléments :</p>
+
+    <div class="liens-accueil">
+        <a class="btn-lien" href="{{ path('app_livre_index') }}">Gérer les Livres</a>
+        <a class="btn-lien" href="{{ path('app_auteur_index') }}">Gérer les Auteurs</a>
+        <a class="btn-lien" href="{{ path('app_genre_index') }}">Gérer les Genres</a>
+    </div>
+{% endblock %}

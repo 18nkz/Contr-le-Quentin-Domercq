@@ -96,3 +96,20 @@ button {
 button:hover {
     background-color: #1d4ed8;
 }
+.liens-accueil {
+    margin-top: 20px;
+}
+
+.btn-lien {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff !important;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-decoration: none !important;
+    margin-right: 10px;
+}
+
+.btn-lien:hover {
+    background-color: #1d4ed8;
+}
